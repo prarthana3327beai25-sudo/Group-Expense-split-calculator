@@ -29,7 +29,7 @@ A console-based group expense manager built using Java OOP, ArrayList, HashMap, 
 ## Setup
 1. Open MySQL Workbench or your MySQL client.
 2. Run the commands in `database.sql`.
-3. Open `src/main/java/com/groupsplit/DatabaseConnection.java`.
+3. Open `DatabaseConnection.java`.
 4. Replace `YOUR_MYSQL_PASSWORD` with your MySQL password. Update the username if needed.
 5. Open the project folder in IntelliJ IDEA or Eclipse as a Maven project.
 6. Allow Maven to download the MySQL Connector/J dependency.
